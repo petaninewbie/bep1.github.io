@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisa Break Even Point (BEP)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white p-6 sm:p-10 rounded-xl shadow-lg">
+
+        <header class="text-center mb-10">
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-blue-800 mb-2">Analisa Break Even Point (BEP)</h1>
+            <p class="text-lg sm:text-xl text-gray-600">Manajemen Keuangan II</p>
+            <p class="text-sm text-gray-500 mt-1">Oleh Rowland Bismark Fernando Pasaribu</p>
+        </header>
+
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4 border-b-2 border-blue-500 pb-2">Pengertian Analisis Titik Impas (BEP)</h2>
+            <p class="text-gray-700 leading-relaxed">
+                Analisis titik impas, atau dikenal dengan nama Analisis Break Even Point (BEP), adalah alat analisis keuangan yang sangat penting dalam perencanaan keuangan perusahaan. Analisis ini sering disebut sebagai analisis perencanaan laba (profit planning).
+            </p>
+            <p class="mt-4 text-gray-700 leading-relaxed">
+                Pada dasarnya, BEP adalah titik di mana hasil penjualan sama dengan total biaya, atau laba sama dengan nol. Ini berarti perusahaan beroperasi dalam kondisi tidak mendapatkan laba dan tidak menderita kerugian. Dengan analisis ini, kita bisa mengetahui hubungan antara biaya tetap, biaya variabel, keuntungan, dan volume kegiatan (penjualan atau produksi).
+            </p>
+        </section>
+
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4 border-b-2 border-blue-500 pb-2">Tujuan Analisis BEP</h2>
+            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                <li>Mendesain spesifikasi produk.</li>
+                <li>Menentukan harga jual persatuan.</li>
+                <li>Menentukan jumlah produksi atau penjualan minimal agar tidak mengalami kerugian.</li>
+                <li>Memaksimalkan jumlah produksi.</li>
+                <li>Merencanakan laba yang diinginkan.</li>
+            </ul>
+        </section>
+        
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4 border-b-2 border-blue-500 pb-2">Rumus yang Digunakan</h2>
+            <div class="mb-6">
+                <h3 class="text-xl font-semibold text-gray-700 mb-2">1. Analisis BEP dalam unit</h3>
+                <div class="bg-gray-100 p-4 rounded-lg">
+                    <p class="text-center font-mono text-lg text-blue-700">
+                        $$BEP_{unit} = \frac{FC}{P-VC}$$
+                    </p>
+                    <p class="mt-2 text-sm text-gray-600">
+                        <strong>Keterangan:</strong><br>
+                        FC = Fixed Cost (Biaya Tetap)<br>
+                        P = Price per unit (Harga per unit)<br>
+                        VC = Variable Cost (Biaya Variabel)
+                    </p>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-xl font-semibold text-gray-700 mb-2">2. Analisis BEP dalam rupiah</h3>
+                <div class="bg-gray-100 p-4 rounded-lg">
+                    <p class="text-center font-mono text-lg text-blue-700">
+                        $$BEP_{rupiah} = \frac{FC}{1-\frac{VC}{S}}$$
+                    </p>
+                    <p class="mt-2 text-sm text-gray-600">
+                        <strong>Keterangan:</strong><br>
+                        S = Sales volume (Volume penjualan)
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="text-2xl font-bold text-gray-800 mb-4 border-b-2 border-blue-500 pb-2">Contoh Kasus</h2>
+            <div class="bg-gray-100 p-4 rounded-lg">
+                <p class="text-gray-700">
+                    <strong>Diketahui (PT. Sungailiat):</strong>
+                    <ul class="list-disc list-inside ml-4 mt-2">
+                        <li>Kapasitas produksi: 100.000 unit</li>
+                        <li>Harga jual per unit: Rp. 5.000</li>
+                        <li>Total Biaya Tetap (FC): Rp. 150.000.000</li>
+                        <li>Total Biaya Variabel (VC): Rp. 250.000.000</li>
+                    </ul>
+                </p>
+                <div class="mt-4">
+                    <h3 class="text-lg font-semibold text-gray-700">Perhitungan BEP:</h3>
+                    <p class="mt-2 text-gray-700">
+                        BEP unit = Rp.150.000.000 / (Rp.5.000 - (Rp.250.000.000 / 100.000))<br>
+                        BEP unit = Rp.150.000.000 / (Rp.5.000 - Rp.2.500) = <strong>60.000 unit</strong>
+                    </p>
+                    <p class="mt-2 text-gray-700">
+                        BEP rupiah = Rp.150.000.000 / (1 - (Rp.250.000.000 / Rp.500.000.000))<br>
+                        BEP rupiah = Rp.150.000.000 / (1 - 0.5) = Rp.150.000.000 / 0.5 = <strong>Rp.300.000.000</strong>
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="mt-10 text-center text-sm text-gray-500">
+            <p>&copy; 2023. Semua hak dilindungi undang-undang.</p>
+        </footer>
+
+    </div>
+    
+    <!-- Include MathJax for LaTeX support -->
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+</body>
+</html>
